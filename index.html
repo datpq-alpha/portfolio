@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Dự Án Tiêu Biểu</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding-bottom: 40px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--secondary-color);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-level {
+            font-size: 0.8rem;
+            color: var(--secondary-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .project-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin: 0 0 15px 0;
+        }
+
+        .project-desc {
+            flex-grow: 1;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .project-link {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+            transition: background-color 0.2s;
+        }
+
+        .project-link:hover {
+            background-color: #2980b9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Danh Mục Dự Án Tiêu Biểu</h1>
+        <p>Hành trình từ Lập trình Web, Phân tích Dữ liệu đến Trí tuệ Nhân tạo</p>
+    </header>
+
+    <div class="container">
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-level">Level 1: UI & Database</div>
+                <h2 class="project-title">Todo List App</h2>
+                <p class="project-desc">Ứng dụng quản lý tác vụ cá nhân, xây dựng giao diện với Streamlit và tích hợp cơ sở dữ liệu SQLite3 để lưu trữ thông tin người dùng.</p>
+                <a href="https://github.com/datpq-alpha/todolist-app" target="_blank" class="project-link">Xem trên GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 2: API Integration</div>
+                <h2 class="project-title">Weather App</h2>
+                <p class="project-desc">Ứng dụng tra cứu thời tiết trực quan, tích hợp trực tiếp OpenWeatherMap API để truy xuất và hiển thị dữ liệu khí tượng theo thời gian thực.</p>
+                <a href="https://github.com/datpq-alpha/weather-app" target="_blank" class="project-link">Xem trên GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 3: Data Visualization</div>
+                <h2 class="project-title">Film Explorer</h2>
+                <p class="project-desc">Công cụ khám phá bộ dữ liệu điện ảnh, ứng dụng thư viện Pandas để xử lý dữ liệu và Plotly để tạo các biểu đồ tương tác sinh động.</p>
+                <a href="https://github.com/datpq-alpha/film-explorer" target="_blank" class="project-link">Xem trên GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 4: Data Analysis</div>
+                <h2 class="project-title">Phân Tích Học Tập</h2>
+                <p class="project-desc">Dự án phân tích dữ liệu giáo dục chuyên sâu (EDA), thực hiện tiền xử lý để rút ra các thông tin chi tiết về hiệu suất và tình hình học tập.</p>
+                <a href="https://github.com/datpq-alpha/Phan-tich-hoc-tap" target="_blank" class="project-link">Xem trên GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 5: AI Integration</div>
+                <h2 class="project-title">Mô Phỏng Thư Viện AI</h2>
+                <p class="project-desc">Ứng dụng web tương tác được deploy trên Streamlit, minh họa trực quan các tính năng và cách thức hoạt động của một số thư viện AI phổ biến.</p>
+                <a href="https://vdbai10k5-datpq-funix.streamlit.app/" target="_blank" class="project-link">Xem Live App</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 6: LLM Application</div>
+                <h2 class="project-title">Python AI Tutor</h2>
+                <p class="project-desc">Trợ lý ảo hỗ trợ học lập trình Python, khai thác API của các mô hình ngôn ngữ lớn (LLM) để giải đáp thắc mắc và gợi ý mã nguồn thông minh.</p>
+                <a href="https://github.com/datpq-alpha/Python-AI-Tutor" target="_blank" class="project-link">Xem trên GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-level">Level 7: Data Engineering</div>
+                <h2 class="project-title">Real-time Financial Data Pipeline</h2>
+                <p class="project-desc">Hệ thống luồng dữ liệu tài chính tự động hóa, thực hiện thu thập, xử lý và cập nhật dữ liệu liên tục theo thời gian thực trên nền tảng Kaggle.</p>
+                <a href="https://www.kaggle.com/code/datpq91/automated-financial-data-pipeline-real-time" target="_blank" class="project-link">Xem trên Kaggle</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Portfolio - Phát triển với tư duy phân tích và tự động hóa.</p>
+    </footer>
+
+</body>
+</html>
